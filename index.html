@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RickProxy</title>
+<style>
+body {
+  background: #080b0e;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+.container {
+  width: 85%;
+  max-width: 550px;
+  padding: 35px;
+  text-align: center;
+  background: #111820;
+  border-radius: 18px;
+}
+h1 { color: #00ff88; font-size: 45px; }
+input {
+  width: 90%;
+  padding: 15px;
+  background: #080d11;
+  border: 1px solid #00ff88;
+  color: white;
+  border-radius: 8px;
+}
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  background: #00ff88;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+#status { color: #00ff88; margin-top: 25px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>RickProxy</h1>
+<p>Your gateway to the internet.</p>
+
+<input id="url" placeholder="Enter website URL...">
+
+<button onclick="search()">SEARCH</button>
+
+<div id="status"></div>
+<p style="color:gray;font-size:11px">RickProxy © 2026 | Just a prank!</p>
+</div>
+
+<script>
+function search() {
+  const url = document.getElementById("url").value.trim();
+  const status = document.getElementById("status");
+
+  if (!url) {
+    status.textContent = "Please enter a website URL!";
+    return;
+  }
+
+  status.textContent = "Connecting to " + url + "...";
+
+  setTimeout(() => {
+    status.textContent = "Connection established!";
+
+    setTimeout(() => {
+      window.location.href =
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+    }, 1000);
+
+  }, 3000);
+}
+</script>
+</body>
+</html>
